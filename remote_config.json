@@ -47,8 +47,8 @@
   "onboarding": {
     "enabled": true,
     "modpack_choice": {
-      "enabled": true,
-      "allow_change_after_onboarding": true
+      "enabled": false,
+      "allow_change_after_onboarding": false
     },
     "control_choice": {
       "enabled": true,
