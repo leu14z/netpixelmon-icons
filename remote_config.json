@@ -1,0 +1,58 @@
+{
+  "app_name": "NetPixelmon",
+  "app_short_name": "NetPixelmon",
+  "links": {
+    "discord": "https://discord.gg/netpixelmon",
+    "tiktok": "https://www.tiktok.com/@netpixelmon",
+    "youtube": "https://www.youtube.com/@NetPixelmon",
+    "instagram": "https://www.instagram.com/netpixelmon",
+    "site": "https://netpixelmon.com.br"
+  },
+  "news": {
+    "url": "https://raw.githubusercontent.com/leu14z/netpixelmon-icons/main/banners.json"
+  },
+  "instances": [
+    {
+      "enabled": true,
+      "source": "modrinth",
+      "id": "netpixelmon",
+      "title": "NetPixelmon",
+      "minecraft_version": "1.16.5",
+      "loader": "forge",
+      "loader_version": "36.2.42",
+      "version_index": 0,
+      "display_title": "NetPixelmon (Padrão)",
+      "description": "Versão oficial completa do servidor NetPixelmon",
+      "badge": "Padrão",
+      "recommended": false,
+      "icon": ""
+    },
+    {
+      "enabled": true,
+      "source": "direct",
+      "id": "netpixelmonlite",
+      "title": "NetPixelmon Lite",
+      "minecraft_version": "1.16.5",
+      "loader": "forge",
+      "loader_version": "36.2.42",
+      "version_name": "1.0",
+      "download_url": "https://github.com/leu14z/netpixelmon-mobile/releases/download/1.0/netpixelmon-mobile-lite.zip",
+      "display_title": "NetPixelmon Lite (Modo Leve)",
+      "description": "Otimizado para celulares fracos (Xaero Minimap + sprites 2D)",
+      "badge": "Modo Lite",
+      "recommended": true,
+      "icon": ""
+    }
+  ],
+  "onboarding": {
+    "enabled": true,
+    "modpack_choice": {
+      "enabled": true,
+      "allow_change_after_onboarding": true
+    },
+    "control_choice": {
+      "enabled": true,
+      "allow_change_after_onboarding": false
+    }
+  }
+}
